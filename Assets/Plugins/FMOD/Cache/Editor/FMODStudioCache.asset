@@ -395,7 +395,7 @@ MonoBehaviour:
   Path: Licencjat/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639156909160201018
+  lastModified: 639303810228768373
   FileSizes:
   - Name: Desktop
     Value: 2940
@@ -656,7 +656,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -6014061963843349986}
   cacheVersion: 131858
-  cacheTime: 639156909160201018
+  cacheTime: 639303810228768373
   SerializableEventsDict:
   - key: event:/FlashlightClick
     index: 0
@@ -1218,7 +1218,7 @@ MonoBehaviour:
   Path: Licencjat/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639156909160181047
+  lastModified: 639303810228758376
   FileSizes:
   - Name: Desktop
     Value: 11802912
